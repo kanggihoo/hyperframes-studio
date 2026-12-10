@@ -1,0 +1,10 @@
+projects/
+node_modules/
+.debug/
+.DS_Store
+.env
+.env.*
+*.mp4
+*.mov
+*.webm
+renders/

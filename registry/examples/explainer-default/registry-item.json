@@ -1,0 +1,35 @@
+{
+  "$schema": "https://hyperframes.heygen.com/schema/registry-item.json",
+  "name": "explainer-default",
+  "type": "hyperframes:example",
+  "title": "Explainer Default",
+  "description": "Calm, airy product demo starter with title push-in and up-close vector UI scene.",
+  "tags": ["explainer", "product-demo", "saas", "minimal"],
+  "dimensions": {
+    "width": 1920,
+    "height": 1080
+  },
+  "duration": 12,
+  "files": [
+    {
+      "path": "index.html",
+      "target": "index.html",
+      "type": "hyperframes:composition"
+    },
+    {
+      "path": "compositions/scene-title.html",
+      "target": "compositions/scene-title.html",
+      "type": "hyperframes:composition"
+    },
+    {
+      "path": "compositions/scene-ui.html",
+      "target": "compositions/scene-ui.html",
+      "type": "hyperframes:composition"
+    },
+    {
+      "path": "frame.md",
+      "target": "frame.md",
+      "type": "hyperframes:asset"
+    }
+  ]
+}

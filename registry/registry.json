@@ -1,0 +1,11 @@
+{
+  "$schema": "https://hyperframes.heygen.com/schema/registry.json",
+  "name": "hyperframes-studio",
+  "homepage": "https://github.com/kanggihoo/hyperframes-studio",
+  "items": [
+    {
+      "name": "explainer-default",
+      "type": "hyperframes:example"
+    }
+  ]
+}
