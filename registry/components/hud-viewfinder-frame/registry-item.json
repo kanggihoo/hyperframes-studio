@@ -1,0 +1,15 @@
+{
+  "$schema": "https://hyperframes.heygen.com/schema/registry-item.json",
+  "name": "hud-viewfinder-frame",
+  "type": "hyperframes:component",
+  "title": "HUD Viewfinder Frame",
+  "description": "Camera viewfinder overlay with corner brackets, scene label, and deterministic hf-seek timecode.",
+  "tags": ["overlay", "hud", "viewfinder", "high-energy"],
+  "files": [
+    {
+      "path": "hud-viewfinder-frame.html",
+      "target": "compositions/components/hud-viewfinder-frame.html",
+      "type": "hyperframes:snippet"
+    }
+  ]
+}

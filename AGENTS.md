@@ -25,6 +25,10 @@ https://raw.githubusercontent.com/kanggihoo/hyperframes-studio/main/registry
 - **ID 충돌 방지**: 블록/컴포넌트마다 2~3글자 접두사(예: `ed-t-`)를 모든 element `id`에 붙인다.
 - **결정성**: `Math.random()`, `Date.now()`, CSS `transition`, `requestAnimationFrame` 기반 시계 금지. GSAP `fromTo` 사용(`from` 금지).
 
+## 프로젝트 전용 스킬
+
+- `.agents/skills/hyperframes/` (`.claude/skills/hyperframes/` symlink): 이 저장소 전용 공식 `hyperframes` 스킬이 설치돼 있다. 영상 제작·레지스트리 작업 시 이 스킬의 계약과 워크플로를 따른다.
+
 ## 필수 검증
 
 `registry/`를 수정하거나 추가한 뒤에는 반드시 아래 스크립트를 실행해 스키마·파일 정합성을 확인한다.

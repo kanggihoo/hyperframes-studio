@@ -6,6 +6,14 @@
     {
       "name": "explainer-default",
       "type": "hyperframes:example"
+    },
+    {
+      "name": "high-energy-spark-open",
+      "type": "hyperframes:block"
+    },
+    {
+      "name": "hud-viewfinder-frame",
+      "type": "hyperframes:component"
     }
   ]
 }

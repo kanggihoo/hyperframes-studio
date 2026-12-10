@@ -1,0 +1,20 @@
+{
+  "$schema": "https://hyperframes.heygen.com/schema/registry-item.json",
+  "name": "high-energy-spark-open",
+  "type": "hyperframes:block",
+  "title": "High-Energy Spark Open",
+  "description": "Spark-to-line flood transition into a high-energy brand slam opener with a detaching carry dot.",
+  "tags": ["opener", "high-energy", "promo", "title-card", "transition"],
+  "dimensions": {
+    "width": 1920,
+    "height": 1080
+  },
+  "duration": 4,
+  "files": [
+    {
+      "path": "high-energy-spark-open.html",
+      "target": "compositions/high-energy-spark-open.html",
+      "type": "hyperframes:composition"
+    }
+  ]
+}
