@@ -13,7 +13,9 @@ hyperframes-studio/
 │   └── components/              # 장면에 끼우는 효과 스니펫 (hyperframes:component)
 ├── presets/                     # 스타일별 FRAME.md 명세 (팔레트·타이포·금지 규칙)
 ├── scripts/
-│   └── validate_registry.py     # registry.json 및 각 아이템 스키마·파일 검증
+│   ├── validate_registry.py        # registry.json 및 각 아이템 스키마·파일 검증
+│   ├── lint-registry-items.mjs     # 공식 hyperframes lint로 블록·컴포넌트 HTML 검증
+│   └── check-registry-innerhtml.mjs # 변수 읽기 파일의 innerHTML 보안 검사
 └── projects/                    # 실제 영상 제작 폴더 (.gitignore로 로컬 전용 유지)
 ```
 
@@ -31,4 +33,6 @@ hyperframes-studio/
 
 ```bash
 python3 scripts/validate_registry.py
+node scripts/lint-registry-items.mjs
+node scripts/check-registry-innerhtml.mjs
 ```

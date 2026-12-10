@@ -31,10 +31,12 @@ https://raw.githubusercontent.com/kanggihoo/hyperframes-studio/main/registry
 
 ## 필수 검증
 
-`registry/`를 수정하거나 추가한 뒤에는 반드시 아래 스크립트를 실행해 스키마·파일 정합성을 확인한다.
+`registry/`를 수정하거나 추가한 뒤에는 반드시 아래 세 검증을 순서대로 실행한다.
 
 ```bash
-python3 scripts/validate_registry.py
+python3 scripts/validate_registry.py         # 매니페스트·JSON 스키마·파일 정합성
+node scripts/lint-registry-items.mjs         # 공식 hyperframes lint로 블록·컴포넌트 HTML 검사
+node scripts/check-registry-innerhtml.mjs    # 변수 읽기 파일의 innerHTML 보안 검사
 ```
 
 ## 보안·공개 범위 규칙
